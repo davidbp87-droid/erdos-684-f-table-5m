@@ -1,0 +1,5 @@
+PASS N=5000000 maxf=114 at n=1772414 bestratio=7.98928148 at n=397231 f=103 undef=18 lastundef=23
+
+real	10m52.537s
+user	3m58.207s
+sys	0m0.204s

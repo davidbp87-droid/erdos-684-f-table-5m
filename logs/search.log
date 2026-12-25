@@ -1,0 +1,164 @@
+maxf record n=10 f=7
+ratio record n=10 f=7 ratio=3.04006137
+maxf record n=16 f=11
+ratio record n=16 f=11 ratio=3.96741136
+maxf record n=18 f=13
+ratio record n=18 f=13 ratio=4.49769133
+maxf record n=24 f=17
+ratio record n=24 f=17 ratio=5.34918567
+maxf record n=31 f=19
+ratio record n=31 f=19 ratio=5.53292685
+maxf record n=47 f=23
+ratio record n=47 f=23 ratio=5.97379695
+maxf record n=74 f=24
+maxf record n=167 f=25
+maxf record n=215 f=29
+maxf record n=219 f=31
+maxf record n=284 f=33
+maxf record n=439 f=35
+maxf record n=474 f=38
+ratio record n=474 f=38 ratio=6.16762235
+maxf record n=566 f=39
+maxf record n=797 f=43
+ratio record n=797 f=43 ratio=6.43630225
+maxf record n=1322 f=48
+ratio record n=1322 f=48 ratio=6.67881746
+maxf record n=2105 f=49
+maxf record n=2804 f=51
+maxf record n=3967 f=55
+maxf record n=4198 f=59
+ratio record n=4198 f=59 ratio=7.07233627
+maxf record n=4549 f=67
+ratio record n=4549 f=67 ratio=7.95472908
+maxf record n=12119 f=73
+maxf record n=20327 f=74
+maxf record n=55383 f=75
+maxf record n=56573 f=76
+maxf record n=64712 f=79
+maxf record n=76463 f=81
+maxf record n=95444 f=85
+maxf record n=117215 f=86
+maxf record n=161159 f=91
+maxf record n=242941 f=96
+maxf record n=370733 f=98
+maxf record n=397231 f=103
+ratio record n=397231 f=103 ratio=7.98928148
+maxf record n=627623 f=104
+maxf record n=899246 f=107
+maxf record n=899247 f=108
+maxf record n=1565614 f=109
+maxf record n=1772414 f=114
+DONE N=5000000 maxf=114 at 1772414 bestratio=7.98928148 at n=397231 f=103 undef=18 lastundef=23
+hist f=5 count=1
+hist f=7 count=15
+hist f=8 count=11
+hist f=9 count=6
+hist f=10 count=2
+hist f=11 count=62
+hist f=12 count=36
+hist f=13 count=309
+hist f=14 count=163
+hist f=15 count=135
+hist f=16 count=118
+hist f=17 count=1335
+hist f=18 count=634
+hist f=19 count=5750
+hist f=20 count=2760
+hist f=21 count=2307
+hist f=22 count=1939
+hist f=23 count=19004
+hist f=24 count=9243
+hist f=25 count=7842
+hist f=26 count=6210
+hist f=27 count=5132
+hist f=28 count=4080
+hist f=29 count=37742
+hist f=30 count=18239
+hist f=31 count=128035
+hist f=32 count=57956
+hist f=33 count=41131
+hist f=34 count=31947
+hist f=35 count=25277
+hist f=36 count=20656
+hist f=37 count=154837
+hist f=38 count=76514
+hist f=39 count=53942
+hist f=40 count=41617
+hist f=41 count=254206
+hist f=42 count=119349
+hist f=43 count=504886
+hist f=44 count=211158
+hist f=45 count=142769
+hist f=46 count=108246
+hist f=47 count=455236
+hist f=48 count=202854
+hist f=49 count=136400
+hist f=50 count=102225
+hist f=51 count=78656
+hist f=52 count=62512
+hist f=53 count=273186
+hist f=54 count=131013
+hist f=55 count=88971
+hist f=56 count=66298
+hist f=57 count=49772
+hist f=58 count=38017
+hist f=59 count=167363
+hist f=60 count=83334
+hist f=61 count=242371
+hist f=62 count=98805
+hist f=63 count=65297
+hist f=64 count=46796
+hist f=65 count=34837
+hist f=66 count=26822
+hist f=67 count=92306
+hist f=68 count=43173
+hist f=69 count=28479
+hist f=70 count=21418
+hist f=71 count=64651
+hist f=72 count=29435
+hist f=73 count=63285
+hist f=74 count=24225
+hist f=75 count=15352
+hist f=76 count=10543
+hist f=77 count=7386
+hist f=78 count=5456
+hist f=79 count=14460
+hist f=80 count=6497
+hist f=81 count=3758
+hist f=82 count=2667
+hist f=83 count=7116
+hist f=84 count=3331
+hist f=85 count=1827
+hist f=86 count=1229
+hist f=87 count=947
+hist f=88 count=702
+hist f=89 count=1844
+hist f=90 count=886
+hist f=91 count=401
+hist f=92 count=313
+hist f=93 count=208
+hist f=94 count=152
+hist f=95 count=115
+hist f=96 count=107
+hist f=97 count=281
+hist f=98 count=182
+hist f=99 count=102
+hist f=100 count=52
+hist f=101 count=191
+hist f=102 count=84
+hist f=103 count=195
+hist f=104 count=76
+hist f=105 count=35
+hist f=106 count=17
+hist f=107 count=41
+hist f=108 count=26
+hist f=109 count=38
+hist f=110 count=12
+hist f=111 count=7
+hist f=112 count=2
+hist f=113 count=5
+hist f=114 count=1
+
+real	15m0.572s
+user	3m38.363s
+sys	0m0.266s
